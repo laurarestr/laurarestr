@@ -1,4 +1,4 @@
-# Hi, I'm Laura Restrepo Cabarcas
+# Hi, I'm Laura Restrepo
 
 Environmental engineering student at **Universidad de la Costa (CUC)**, Barranquilla, Colombia (expected Dec 2028).
 I build models and small tools in **Python, JavaScript and GIS** to understand air quality, drinking-water treatment and coastal erosion.
