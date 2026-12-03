@@ -7,11 +7,11 @@ Looking for a **summer 2027 internship** in environmental engineering.
 
 ## Projects
 
-| Project | What it does | Tools |
-| --- | --- | --- |
-| [AIR-BAQ](https://github.com/laurarestr/air-baq) | Classifies daily PM2.5 exposure risk in Barranquilla from 3,219 station-days (2019–2025) | Python, ERA5, chi-square tests |
-| [Chlorine dosing model](https://github.com/laurarestr/chlorine-dosing-model) | Two-zone ODE model of a drinking-water contact tank with flow + PI dosing control | Python, NumPy, RK4, JavaScript simulator |
-| [Puerto Colombia coast](https://github.com/laurarestr/puerto-colombia-coast) | Interactive map of how the Atlántico coastline changes from 1880 to 2050 | HTML, JavaScript, SVG, ArcGIS StoryMaps |
+| Project | What it does | Tools | Live demo |
+| --- | --- | --- | --- |
+| [AIR-BAQ](https://github.com/laurarestr/air-baq) | Classifies daily PM2.5 exposure risk in Barranquilla from 3,219 station-days (2019–2025) | Python, ERA5, chi-square tests | — |
+| [Chlorine dosing model](https://github.com/laurarestr/chlorine-dosing-model) | Two-zone ODE model of a drinking-water contact tank with flow + PI dosing control | Python, NumPy, RK4, JavaScript simulator | [Open simulator](https://laurarestr.github.io/chlorine-dosing-model/) |
+| [Puerto Colombia coast](https://github.com/laurarestr/puerto-colombia-coast) | Interactive map of how the Atlántico coastline changes from 1880 to 2050 | HTML, JavaScript, SVG, ArcGIS StoryMaps | [Open simulation](https://laurarestr.github.io/puerto-colombia-coast/) |
 
 ## Skills
 
