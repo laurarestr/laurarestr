@@ -5,6 +5,8 @@ I build models and small tools in **Python, JavaScript and GIS** to understand a
 
 Looking for a **summer 2027 internship** in environmental engineering.
 
+🌐 **Portfolio, papers and simulations:** [laurarestr.github.io](https://laurarestr.github.io)
+
 ## Projects
 
 | Project | What it does | Tools | Live demo |
@@ -19,4 +21,4 @@ Python (NumPy, Matplotlib) · JavaScript/HTML · ODE modeling · ArcGIS StoryMap
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/laurarestr) · laurestr29@gmail.com
+[Portfolio](https://laurarestr.github.io) · [LinkedIn](https://linkedin.com/in/laurarestr) · laurestr29@gmail.com
